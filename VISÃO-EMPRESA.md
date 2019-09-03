@@ -1,8 +1,8 @@
 PERSONAS
 Gamer: Um perfil de pessoa que busca novidades para os melhores desempenhos durante suas partidas.
 Smartphones:
-•	Usuário de IOS: Perfil de pessoa que busca por periféricos compatíveis com o sistema operacional IOS.
-•	Usuário de Android: Perfil de pessoa que busca por periféricos compatíveis com o sistema operacional Android.
+• Usuário de IOS: Perfil de pessoa que busca por periféricos compatíveis com o sistema operacional IOS.
+• Usuário de Android: Perfil de pessoa que busca por periféricos compatíveis com o sistema operacional Android.
 	
 
 INFORMAÇÕES CONSUMIDAS
