@@ -9,7 +9,9 @@
 * Fazer buscas de periféricos eletrônicos para comprar.
 
 **QUEM PRODUZ?**
-Lojas terceiras como Lojas Americanas, Magazine Luiza, Amazon, etc.
+* Lojas Americanas;
+**Magazine Luiza;**
+**Amazon.**
 
 **QUEM CONSOME?**
-Gamer e usuário smartphones.
+* Gamer e usuário smartphones.
