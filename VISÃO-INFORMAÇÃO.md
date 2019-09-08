@@ -10,8 +10,8 @@
 
 **QUEM PRODUZ?**
 * Lojas Americanas;
-**Magazine Luiza;**
-**Amazon.**
+* Magazine Luiza;
+* Amazon.
 
 **QUEM CONSOME?**
 * Gamer e usuário smartphones.
