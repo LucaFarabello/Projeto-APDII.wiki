@@ -1,5 +1,5 @@
 **ELEMENTOS DE INFRAESTRUTURA**
-![](https://www.everit.com.br/wp-content/uploads/2018/08/IAAS.png)
+![](file:///C:/Temp/ELEMENTOS%20DE%20INFRA.PNG)
 
 **TECNOLOGIAS - PLATAFORMAS**
 * Appery.io
