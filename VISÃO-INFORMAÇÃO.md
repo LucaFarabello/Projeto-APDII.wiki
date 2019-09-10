@@ -1,17 +1,21 @@
 **INFORMAÇÕES CONSUMIDAS**
-* Usuário de smartphone: Periféricos de smartphone
+* Usuários de smartphones: Periféricos de smartphone
 * Gamer: Periféricos de computadores.
+* Vendedores: Informações disponibilizadas em API.
 
 **INFORMAÇÕES PRODUZIDAS**
 * Quais periféricos as personas mais buscam.
+* Como buscam.
+* Preferências 
 
 **OBJETIVO DE CADA ARTEFATO DE INFORMAÇÃO**
 * Fazer buscas de periféricos eletrônicos para comprar.
+* Disponibilizar API REST para consumo das informações.
 
 **QUEM PRODUZ?**
-* Lojas Americanas;
-* Magazine Luiza;
-* Amazon.
+* Pichau;
+* Chip art;
+* Kabum.
 
 **QUEM CONSOME?**
-* Gamer e usuário smartphones.
+* Gamers, usuários smartphones e vendedores
