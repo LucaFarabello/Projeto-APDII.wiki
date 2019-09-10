@@ -2,4 +2,6 @@
 
 * Gamer: Um perfil de pessoa que busca novidades para os melhores desempenhos durante suas partidas.
 
-* Smartphones: Usuário de IOS: Perfil de pessoa que busca por periféricos compatíveis com o sistema operacional IOS. Usuário de Android: Perfil de pessoa que busca por periféricos compatíveis com o sistema operacional Android.
+* Usuários de smartphones: Perfil de usuário que busca produtos para smartphones.
+
+* Empresas terceiras que fornecem os produtos para a plataforma.(Vendedores) Lojas: Pichau, Chip art, Kabum.  
