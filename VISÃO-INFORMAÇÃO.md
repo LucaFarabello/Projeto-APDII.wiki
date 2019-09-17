@@ -1,3 +1,7 @@
+Diagrama de Componentes
+
+![](https://raw.githubusercontent.com/LucaFarabello/Projeto-APDII/master/diagrama%20de%20componente.jpg)
+
 **INFORMAÇÕES CONSUMIDAS**
 * Usuários de smartphones: Periféricos de smartphone
 * Gamer: Periféricos de computadores.
