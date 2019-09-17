@@ -1,10 +1,4 @@
-> FAZER DIAGRAMA DE DEPLOYMENT
-
-***
-
-
 **ELEMENTOS DE INFRAESTRUTURA**
-![](https://www.everit.com.br/wp-content/uploads/2018/08/IAAS.png)
 
 **TECNOLOGIAS - PLATAFORMAS**
 * Appery.io
