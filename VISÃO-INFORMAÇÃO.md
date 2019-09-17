@@ -1,6 +1,10 @@
-Diagrama de Componentes
+**Diagrama de Componentes**
 
 ![](https://raw.githubusercontent.com/LucaFarabello/Projeto-APDII/master/diagrama%20de%20componente.jpg)
+
+**Diagrama de Modelo de Domínio**
+
+https://raw.githubusercontent.com/LucaFarabello/Projeto-APDII/master/a4ba2515-e995-420d-9f22-0730bfa71086.jpg
 
 **INFORMAÇÕES CONSUMIDAS**
 * Usuários de smartphones: Periféricos de smartphone
