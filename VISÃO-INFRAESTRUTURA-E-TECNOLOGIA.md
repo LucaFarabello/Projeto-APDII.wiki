@@ -1,4 +1,3 @@
-![](https://user-images.githubusercontent.com/36744554/65003139-77201f80-d8cd-11e9-8a3d-79b74d6f9847.jpg)
 > FAZER DIAGRAMA DE DEPLOYMENT
 
 ***
