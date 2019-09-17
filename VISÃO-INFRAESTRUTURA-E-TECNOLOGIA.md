@@ -1,5 +1,7 @@
 **ELEMENTOS DE INFRAESTRUTURA**
 
+![](https://raw.githubusercontent.com/LucaFarabello/Projeto-APDII/master/diagrama-rede.png)
+
 **TECNOLOGIAS - PLATAFORMAS**
 * Appery.io
 * TheAppBuilder
