@@ -1,6 +1,6 @@
-**Diagrama de Componentes**
+Nossa plataforma não se resume em buscar preços e trás a facilidade de vendas entre lojas parceiras e clientes como sistema de recomendação.
 
-![](https://raw.githubusercontent.com/LucaFarabello/Projeto-APDII/master/diagrama%20de%20componente.jpg)
+![](https://raw.githubusercontent.com/LucaFarabello/Projeto-APDII/master/Tabela%20-%20Visão%20Informacao.png)
 
 **Diagrama de Modelo de Domínio**
 
